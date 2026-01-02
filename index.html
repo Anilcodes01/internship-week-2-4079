@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="img-container">
+        <img
+          src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80"
+          alt="User Profile"
+          id="profile-pic"
+        />
+      </div>
+
+      <div class="info">
+        <h2 id="name">Alex Morgan</h2>
+        <p class="role">Frontend Developer</p>
+        <p class="bio">
+          Building digital experiences with pixels and code. Lover of coffee and
+          clean UI.
+        </p>
+      </div>
+
+      <div class="buttons">
+        <button id="follow-btn" class="btn primary">Follow</button>
+        <button id="details-btn" class="btn secondary">View Details</button>
+      </div>
+
+      <div id="details-container" class="details hidden">
+        <div class="detail-item">
+          <span>📍 Location:</span>
+          <span>San Francisco, CA</span>
+        </div>
+        <div class="detail-item">
+          <span>📧 Email:</span>
+          <span>alex@example.com</span>
+        </div>
+        <div class="detail-item">
+          <span>🔗 Website:</span>
+          <span>alex.dev</span>
+        </div>
+        <div class="skills">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JS</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
